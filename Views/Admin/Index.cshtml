@@ -1,0 +1,22 @@
+﻿@model IdentityDemo.Models.AdminDashboardViewModel
+@{
+    ViewData["Title"] = "Administrator Dashboard";
+}
+<h1>Administrator Dashboard</h1>
+<p>Welcome, @User.Identity?.Name.</p>
+<div class="row g-3">
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h2 class="h5">Registered users</h2>
+            <p class="display-6">@Model.TotalUsers</p>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h2 class="h5">Administrators</h2>
+            <p class="display-6">@Model.Administrators</p>
+        </div>
+    </div>
+</div>
+<a asp-controller="Members" asp-action="Index"
+   class="btn btn-outline-primary mt-3">Member area</a>
